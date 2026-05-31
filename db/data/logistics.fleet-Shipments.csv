@@ -1,0 +1,5 @@
+trackingNumber,customer_ID,driver_ID,vehicle_ID,pickupAddress,deliveryAddress,pickupCity,deliveryCity,weight,status,bookedAt,pickedUpAt,estimatedDelivery,actualDistance,charges,paymentStatus
+SL-2026-00001,<CUST_UUID1>,<DRI_UUID1>,<VEH_UUID1>,Bangalore Warehouse,Chennai Hub,Bangalore,Chennai,120,Booked,2026-06-01T10:00:00,,2026-06-02T18:00:00,350,1500,Pending
+SL-2026-00002,<CUST_UUID2>,<DRI_UUID2>,<VEH_UUID2>,Bangalore Hub,Hyderabad Center,Bangalore,Hyderabad,200,InTransit,2026-06-01T09:00:00,2026-06-01T11:00:00,2026-06-02T20:00:00,570,2500,Paid
+SL-2026-00003,<CUST_UUID1>,<DRI_UUID1>,<VEH_UUID1>,Chennai Depot,Bangalore Hub,Chennai,Bangalore,150,Delivered,2026-05-28T08:00:00,2026-05-28T10:00:00,2026-05-29T18:00:00,350,1800,Paid
+SL-2026-00004,<CUST_UUID2>,<DRI_UUID2>,<VEH_UUID2>,Hyderabad Hub,Bangalore Depot,Hyderabad,Bangalore,180,OutForDelivery,2026-06-01T07:30:00,2026-06-01T09:00:00,2026-06-02T15:00:00,570,2200,Pending

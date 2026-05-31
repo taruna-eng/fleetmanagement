@@ -1,0 +1,52 @@
+### Get available vehicles
+GET http://localhost:4004/odata/v4/LogisticsService/Vehicles?$filter=status eq 'Available'
+
+###
+
+### Get shipments in transit
+GET http://localhost:4004/odata/v4/LogisticsService/Shipments?$filter=status eq 'InTransit'
+
+###
+
+### Get shipments by customer
+GET http://localhost:4004/odata/v4/LogisticsService/Shipments?$filter=customer_ID eq '<UUID>'
+
+###
+
+### Create shipment
+POST http://localhost:4004/odata/v4/LogisticsService/Shipments
+Content-Type: application/json
+
+{
+  "trackingNumber": "SL-2026-001",
+  "customer_ID": "<UUID>",
+  "driver_ID": "<UUID>",
+  "vehicle_ID": "<UUID>",
+  "pickupAddress": "Bangalore",
+  "deliveryAddress": "Chennai",
+  "pickupCity": "Bangalore",
+  "deliveryCity": "Chennai",
+  "weight": 100,
+  "bookedAt": "2026-06-01T10:00:00"
+}
+
+###
+
+### Update shipment to Delivered
+PATCH http://localhost:4004/odata/v4/LogisticsService/Shipments('<UUID>')
+Content-Type: application/json
+
+{
+  "status": "Delivered",
+  "deliveredAt": "2026-06-02T15:00:00"
+}
+
+###
+
+### Get routes between two cities
+GET http://localhost:4004/odata/v4/LogisticsService/Routes?$filter=fromCity eq 'Bangalore' and toCity eq 'Chennai'
+
+###
+
+### Get drivers sorted by rating descending
+GET http://localhost:4004/odata/v4/LogisticsService/Drivers?$orderby=rating desc

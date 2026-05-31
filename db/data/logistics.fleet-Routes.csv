@@ -1,0 +1,3 @@
+fromCity,toCity,distance,estimatedHours,tollCharges,isActive
+Bangalore,Chennai,350,6,500,true
+Bangalore,Hyderabad,570,9,800,true

@@ -1,0 +1,4 @@
+registrationNumber,type,make,model,year,capacity,fuelType,status,mileage,insuranceExpiry
+KA01AB1234,Truck,Tata,Ultra,2020,5000,Diesel,Available,120000,2027-01-01
+KA02CD5678,Van,AshokLeyland,Dost,2021,2000,Diesel,OnTrip,80000,2026-10-01
+KA03EF9012,Bike,Hero,Splendor,2022,100,Petrol,Available,20000,2026-08-01

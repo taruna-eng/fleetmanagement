@@ -1,0 +1,4 @@
+name,company,phone,email,address,city,pincode,gstNumber,tier
+John Doe,ABC Pvt Ltd,9990001111,john@mail.com,Bangalore,Bangalore,560001,GST123,Regular
+Alice Smith,XYZ Ltd,9990002222,alice@mail.com,Chennai,Chennai,600001,GST456,Premium
+
